@@ -15,3 +15,9 @@ resource "aws_subnet" "vpn_dmz_a" {
   cidr_block        = "10.42.10.0/24"
   availability_zone = "${var.region}a"
 }
+
+resource "aws_subnet" "vpn_dmz_b" {
+  vpc_id            = aws_vpc.cerberus_core.id
+  cidr_block        = "10.42.11.0/24"
+  availability_zone = "${var.region}b"
+}

@@ -18,3 +18,8 @@
         value: '1'
         state: present
         reload: true
+
+    - name: Enforce default deny incoming traffic
+      community.general.ufw:
+        direction: incoming
+        policy: deny

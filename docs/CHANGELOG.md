@@ -6,3 +6,6 @@
 
 ## [2.1.1]
 - Tuned TCP reuse for high-throughput telemetry links.
+
+## [2.2.0]
+- Added multi-AZ DMZ subnet and firewall hardening.

@@ -12,3 +12,8 @@ variable "environment" {
   type    = string
   default = "production"
 }
+
+variable "enable_flow_logs" {
+  type    = bool
+  default = true
+}

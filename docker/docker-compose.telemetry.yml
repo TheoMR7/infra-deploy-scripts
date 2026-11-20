@@ -12,3 +12,7 @@ services:
     image: prom/node-exporter:v1.8.0
     restart: unless-stopped
     network_mode: host
+
+  alertmanager:
+    image: prom/alertmanager:v0.27.0
+    restart: unless-stopped

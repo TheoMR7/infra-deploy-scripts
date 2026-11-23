@@ -6,3 +6,5 @@ After=network-online.target
 Type=simple
 Restart=on-failure
 RestartSec=5s
+User=aetheris-ops
+ExecStart=/usr/local/bin/cerberus-agent --config /etc/aetheris/gateway.conf

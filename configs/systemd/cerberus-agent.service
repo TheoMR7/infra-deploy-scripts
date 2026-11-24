@@ -8,3 +8,6 @@ Restart=on-failure
 RestartSec=5s
 User=aetheris-ops
 ExecStart=/usr/local/bin/cerberus-agent --config /etc/aetheris/gateway.conf
+
+[Install]
+WantedBy=multi-user.target

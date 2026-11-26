@@ -1,0 +1,3 @@
+route:
+  receiver: ops-email
+  group_wait: 30s

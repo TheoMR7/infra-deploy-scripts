@@ -2,3 +2,9 @@
 Address = 10.42.200.1/24
 ListenPort = 51820
 MTU = 1420
+
+[Peer]
+# Paris-CDG
+AllowedIPs = 10.42.201.0/24
+Endpoint = paris.hub.aetheris-logistics.tech:51820
+PersistentKeepalive = 25

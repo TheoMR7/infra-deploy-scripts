@@ -8,3 +8,9 @@ MTU = 1420
 AllowedIPs = 10.42.201.0/24
 Endpoint = paris.hub.aetheris-logistics.tech:51820
 PersistentKeepalive = 25
+
+[Peer]
+# Lyon-Biopole
+AllowedIPs = 10.42.202.0/24
+Endpoint = lyon.hub.aetheris-logistics.tech:51820
+PersistentKeepalive = 25

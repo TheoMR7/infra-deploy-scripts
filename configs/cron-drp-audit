@@ -1,1 +1,2 @@
 0 */6 * * * root /usr/local/bin/check_tunnels.sh >> /var/log/aetheris/tunnels.log 2>&1
+30 2 * * * root /usr/local/bin/backup_state.sh

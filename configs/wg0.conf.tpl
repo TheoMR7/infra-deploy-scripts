@@ -14,3 +14,9 @@ PersistentKeepalive = 25
 AllowedIPs = 10.42.202.0/24
 Endpoint = lyon.hub.aetheris-logistics.tech:51820
 PersistentKeepalive = 25
+
+[Peer]
+# Frankfurt-FRA
+AllowedIPs = 10.42.203.0/24
+Endpoint = fra.hub.aetheris-logistics.tech:51820
+PersistentKeepalive = 25

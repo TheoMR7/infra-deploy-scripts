@@ -20,3 +20,9 @@ PersistentKeepalive = 25
 AllowedIPs = 10.42.203.0/24
 Endpoint = fra.hub.aetheris-logistics.tech:51820
 PersistentKeepalive = 25
+
+[Peer]
+# Zurich-ZRH
+AllowedIPs = 10.42.204.0/24
+Endpoint = zrh.hub.aetheris-logistics.tech:51820
+PersistentKeepalive = 25

@@ -32,3 +32,9 @@ PersistentKeepalive = 25
 AllowedIPs = 10.42.205.0/24
 Endpoint = bru.hub.aetheris-logistics.tech:51820
 PersistentKeepalive = 25
+
+[Peer]
+# Amsterdam-AMS
+AllowedIPs = 10.42.206.0/24
+Endpoint = ams.hub.aetheris-logistics.tech:51820
+PersistentKeepalive = 25

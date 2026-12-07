@@ -38,3 +38,9 @@ PersistentKeepalive = 25
 AllowedIPs = 10.42.206.0/24
 Endpoint = ams.hub.aetheris-logistics.tech:51820
 PersistentKeepalive = 25
+
+[Peer]
+# Milan-MXP
+AllowedIPs = 10.42.207.0/24
+Endpoint = mxp.hub.aetheris-logistics.tech:51820
+PersistentKeepalive = 25

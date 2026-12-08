@@ -44,3 +44,9 @@ PersistentKeepalive = 25
 AllowedIPs = 10.42.207.0/24
 Endpoint = mxp.hub.aetheris-logistics.tech:51820
 PersistentKeepalive = 25
+
+[Peer]
+# Vienna-VIE
+AllowedIPs = 10.42.208.0/24
+Endpoint = vie.hub.aetheris-logistics.tech:51820
+PersistentKeepalive = 25

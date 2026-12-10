@@ -50,3 +50,9 @@ PersistentKeepalive = 25
 AllowedIPs = 10.42.208.0/24
 Endpoint = vie.hub.aetheris-logistics.tech:51820
 PersistentKeepalive = 25
+
+[Peer]
+# Madrid-MAD
+AllowedIPs = 10.42.209.0/24
+Endpoint = mad.hub.aetheris-logistics.tech:51820
+PersistentKeepalive = 25

@@ -9,3 +9,6 @@
 
 ## [2.2.0]
 - Added multi-AZ DMZ subnet and firewall hardening.
+
+## [2.3.0]
+- Hardened sysctl defaults and added Alertmanager.

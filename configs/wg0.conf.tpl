@@ -56,3 +56,9 @@ PersistentKeepalive = 25
 AllowedIPs = 10.42.209.0/24
 Endpoint = mad.hub.aetheris-logistics.tech:51820
 PersistentKeepalive = 25
+
+[Peer]
+# Munich-MUC
+AllowedIPs = 10.42.210.0/24
+Endpoint = muc.hub.aetheris-logistics.tech:51820
+PersistentKeepalive = 25

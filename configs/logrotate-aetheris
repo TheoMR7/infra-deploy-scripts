@@ -1,0 +1,6 @@
+/var/log/aetheris/*.log {
+  daily
+  rotate 30
+  compress
+  missingok
+}
